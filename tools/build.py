@@ -21,6 +21,8 @@ PAGES = {
 'zh/preface.html': ('book/zh/00-preface.md','zh-CN','en/preface.html'),
 'en/01.html': ('book/en/01-energy-made-ai-possible.md','en','zh/01.html'),
 'zh/01.html': ('book/zh/01-energy-made-ai-possible.md','zh-CN','en/01.html'),
+'en/06a.html': ('book/en/06a-dual-recursion.md','en','zh/06a.html'),
+'zh/06a.html': ('book/zh/06a-dual-recursion.md','zh-CN','en/06a.html'),
 }
 REVERSE = {v[0]: k for k,v in PAGES.items()}
 def build():

@@ -9,6 +9,7 @@
 | 04 | 数字速度与物理速度的冲突 | Digital Speed vs. Physical Speed | Planned / 待写 |
 | 05 | 能源实用主义 | Energy Pragmatism | Planned / 待写 |
 | 06 | 生物大脑与数字之神 | The Biological Brain and the Digital God | Planned / 待写 |
+| 06A | [双向递归：当AI进化时，人类如何进化](zh/06a-dual-recursion.md) | [Dual Recursion: How Humans Evolve as AI Evolves](en/06a-dual-recursion.md) | Published / 已发布 · 2026-12-06 |
 | 07 | 连接看似无关的点 | Connecting the Dots | Planned / 待写 |
 | 08 | 与 AI 辩论的艺术 | The Art of Debating AI | Planned / 待写 |
 | 09 | 开源思维与人类文明 | Open-source Thinking and Human Civilization | Planned / 待写 |
