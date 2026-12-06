@@ -2,7 +2,7 @@
 
 | # | 简体中文 | English | Status |
 |---|---|---|---|
-| 00 | [序言：为什么要怼 AI？](zh/00-preface.md) | [Preface: Why Challenge AI?](en/00-preface.md) | Genesis |
+| 00 | [前言：AI 游牧时代](zh/00-preface.md) | [Preface: The Age of AI Nomads](en/00-preface.md) | Genesis |
 | 01 | [化石能源如何孕育人工智能](zh/01-energy-made-ai-possible.md) | [How Fossil Energy Made AI Possible](en/01-energy-made-ai-possible.md) | Genesis |
 | 02 | AI 革命背后的能源革命 | The Energy Revolution Behind AI | Planned / 待写 |
 | 03 | 技术奇点与能源预测悖论 | The Singularity and the Energy Forecasting Paradox | Planned / 待写 |

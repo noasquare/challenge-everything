@@ -1,5 +1,9 @@
 # Changelog / 版本记录
 
+## Unreleased / 持续迭代
+
+- Reframed the preface as the Age of AI Nomads, and added a repeatable public case-submission route. / 重写「AI 游牧时代」双语前言，加入可复用的读者投稿入口。
+
 ## v0.1.0 — Genesis / 创世版
 
 - Bilingual introduction, manifesto, CHALLENGE Protocol and book roadmap. / 双语简介、宣言、协议及书籍目录。

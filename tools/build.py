@@ -14,6 +14,7 @@ PAGES = {
 'manifesto.html': ('MANIFESTO.md','en',None),
 'evidence.html': ('evidence/README.md','en',None),
 'debate.html': ('debates/001-power-and-ai.md','en',None),
+'cases.html': ('cases/README.md','en',None),
 'contribute.html': ('CONTRIBUTING.md','en',None),
 'license-content.html': ('LICENSE-CONTENT.md','en',None),
 'en/preface.html': ('book/en/00-preface.md','en','zh/preface.html'),

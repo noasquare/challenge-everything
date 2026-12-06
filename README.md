@@ -5,6 +5,8 @@
 
 **Don't outsource your thinking. Challenge everything, including yourself.**
 
+**The Age of AI Nomads.** This is an open book and a place to show what you accomplished by challenging an AI answer, an industry rule, or your own assumption. [Read the author’s preface](book/en/00-preface.md) or [submit a challenge case](cases/README.md).
+
 What happens when AI capability moves faster than the power systems underneath it? We use that question to test a larger idea: open not just the conclusion, but the assumptions, objections, evidence, and revisions that produced it.
 
 Start with [Why challenge AI?](book/en/00-preface.md) or [How fossil energy made AI possible](book/en/01-energy-made-ai-possible.md). Try the [first debate](debates/001-power-and-ai.md), then send a better argument through an issue or pull request.
